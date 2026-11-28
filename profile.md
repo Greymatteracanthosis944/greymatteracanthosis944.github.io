@@ -1,3 +1,3 @@
-![my_picture](./image/myself.jpg)
+![my_picture](./images/myself.jpg)
 - Watsapol Pinkrekkrij
 - Art

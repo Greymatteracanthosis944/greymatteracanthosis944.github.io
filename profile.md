@@ -1,8 +1,8 @@
-## Hi 👋, I'm Art
+# Hi 👋, I'm Art
 
 ![my_picture](./images/myself.jpg)
 
-**Watsapol Pinkrekkrij**
+😎 **Watsapol Pinkrekkrij**
 
 > Computer Science student at Kasetsart University, Sriracha Campus
 
@@ -10,11 +10,13 @@
 
 ## 👨‍💻 About Me
 
-- 🌱 Former intern at **depa** (Digital Economy Promotion Agency)
-- 💻 Experienced in developing an **e-learning platform mini app** with React, Vite & Tailwind CSS
-- 🔭 Working with **MySQL** backends and integrating **Native Mini App SDKs**
-- ⚙️ Experienced in developing a **system automation notification** with Power Automate
-- 💬 Primarily communicate in Thai
+🌱 During my internship at **depa** (Digital Economy Promotion Agency), I:
+
+- 💻 Developed an **e-learning platform mini app** using React, Vite, and Tailwind CSS
+- 🔭 Worked with **MySQL** backends and integrated **native Mini App SDKs**
+- ⚙️ Built an **automated notification system** using Power Automate
+
+💬 I primarily communicate in Thai
 
 ## 🛠️ Tech Stack
 
@@ -31,7 +33,7 @@
 | Project | Description | Tech |
 |:--|:--|:--|
 | E-learning Mini App | Learning platform with registration, video, quiz and badge/certificate features | React, Vite, Tailwind CSS, MySQL |
-| Notification Automation | System automation notification workflow | Power Automate |
+| Notification Automation | Designed and implemented an automated workflow to deliver notifications to users of the E-learning Mini App | Power Automate |
 
 ## 📫 Contact
 
